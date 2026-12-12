@@ -1,11 +1,9 @@
 package baseTest;
-
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestResult;
 import org.testng.annotations.*;
-
 import utilities.ConfigReader;
 import utilities.DriverManager;
 import utilities.ExtentReportManager;
